@@ -1,7 +1,8 @@
 #include <iostream>
+#include <webgpu/webgpu_cpp.h>
 
 int main()
 {
-    std::cout << "Hello World" << std::endl;
-    return 0;
+    wgpu::Instance instance = wgpu::CreateInstance();
+    std::cout << (instance ? "Dawn works" : "Instance creation failed") << "\n";
 }
